@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Dearest Didi ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #100d20, #321542, #170d29);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.crown {
+    font-size: 55px;
+    animation: float 3s infinite ease-in-out;
+}
+
+h1 {
+    color: #ffd98a;
+    font-size: 34px;
+    margin: 15px 0;
+    text-shadow: 0 0 15px #e7ad55;
+}
+
+.subtitle {
+    color: #f5c9e7;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.countdown {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.time {
+    background: rgba(255,255,255,0.09);
+    border: 1px solid #e8bd75;
+    border-radius: 15px;
+    padding: 18px 12px;
+    min-width: 70px;
+    box-shadow: 0 0 15px #9b60b9;
+}
+
+.time span {
+    display: block;
+    font-size: 27px;
+    color: #ffd98a;
+}
+
+.time small {
+    color: #f5c9e7;
+}
+
+.message {
+    max-width: 400px;
+    line-height: 1.8;
+    color: #f7e9f5;
+    margin: 20px 0;
+}
+
+button {
+    background: linear-gradient(90deg, #e9b65f, #f4c9df);
+    color: #24132c;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #e8bd75;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.08);
+    max-width: 400px;
+    line-height: 1.8;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: rise 7s linear infinite;
+    opacity: 0.7;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    50% { transform: translateY(-12px); }
+}
+
+footer {
+    margin-top: 30px;
+    color: #e9c5e2;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="crown">👑</div>
+
+    <h1>Something Magical Is Coming...</h1>
+
+    <p class="subtitle">
+        A little surprise for my dearest Didi ❤️
+    </p>
+
+    <p>✨ THE COUNTDOWN BEGINS ✨</p>
+
+    <div class="countdown">
+        <div class="time">
+            <span id="days">00</span>
+            <small>Days</small>
+        </div>
+
+        <div class="time">
+            <span id="hours">00</span>
+            <small>Hours</small>
+        </div>
+
+        <div class="time">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+        </div>
+
+        <div class="time">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+        </div>
+    </div>
+
+    <p class="message">
+        Every special person deserves a special day.
+        And someone very special is about to celebrate hers.
+        Get ready, Didi! 💗
+    </p>
+
+    <button onclick="showSurprise()">
+        Open Your Little Surprise 💌
+    </button>
+
+    <div id="surprise">
+        <h2 style="color:#ffd98a;">Dear Didi ❤️</h2>
+        <p>
+            Your birthday is almost here!
+            May your life always be filled with happiness,
+            beautiful moments, success and endless smiles.
+        </p>
+        <br>
+        <h2>🎂 Happy Birthday in Advance! 🎂</h2>
+        <p>With love, from your brother ❤️</p>
+    </div>
+
+    <footer>
+        Made with love, specially for Didi ✨
+    </footer>
+
+</div>
+
+<script>
+
+// Birthday: 28 December 2026
+const birthday = new Date(2026, 11, 28, 0, 0, 0).getTime();
+
+function updateCountdown() {
+    const now = new Date().getTime();
+    const distance = birthday - now;
+
+    if (distance <= 0) {
+        document.querySelector("h1").innerText =
+            "Happy Birthday, Didi! 🎂";
+        document.querySelector(".countdown").style.display = "none";
+        return;
+    }
+
+    document.getElementById("days").innerText =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    document.getElementById("hours").innerText =
+        Math.floor((distance / (1000 * 60 * 60)) % 24);
+
+    document.getElementById("minutes").innerText =
+        Math.floor((distance / (1000 * 60)) % 60);
+
+    document.getElementById("seconds").innerText =
+        Math.floor((distance / 1000) % 60);
+}
+
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// Floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️", "💗", "✨", "🌸", "💜"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
