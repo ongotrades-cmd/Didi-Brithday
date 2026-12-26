@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Didi ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: #87435f;
+    text-align: center;
+    overflow-x: hidden;
+
+    background:
+      radial-gradient(circle at 10% 10%, #fff9fc, transparent 35%),
+      radial-gradient(circle at 90% 80%, #f6c5da, transparent 40%),
+      linear-gradient(135deg, #ffe6ef, #f7c5d9, #fff0f5);
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.header-decoration {
+    font-size: 48px;
+    animation: float 3s infinite ease-in-out;
+}
+
+h1 {
+    color: #a43e70;
+    font-size: 34px;
+    margin: 15px 0;
+    text-shadow: 0 2px 12px white;
+}
+
+.subtitle {
+    font-size: 17px;
+    margin: 15px 0 25px;
+    color: #99516e;
+    line-height: 1.7;
+}
+
+.divider {
+    color: #d47b9e;
+    font-size: 23px;
+    margin: 20px;
+}
+
+.photo-frame {
+    background: #fff9fc;
+    padding: 11px;
+    border: 3px solid #e8a0bc;
+    border-radius: 24px;
+    margin: 30px auto;
+    max-width: 440px;
+    box-shadow: 0 10px 30px #b65d8350;
+    transform: rotate(-1deg);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.photo-caption {
+    padding: 14px 5px 5px;
+    font-size: 15px;
+    color: #a44c73;
+}
+
+.message {
+    line-height: 1.9;
+    margin: 25px auto;
+    max-width: 450px;
+    font-size: 17px;
+}
+
+button {
+    background: linear-gradient(110deg, #d96d9c, #f2a9c5);
+    color: white;
+    border: 1px solid white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #c86c9655;
+    margin: 12px;
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+.hidden-box {
+    display: none;
+    background: #fff8fb;
+    border: 2px solid #e7a2bd;
+    border-radius: 22px;
+    padding: 25px;
+    margin: 25px auto;
+    line-height: 1.9;
+    box-shadow: 0 8px 25px #c86c9633;
+    animation: appear 1s ease;
+}
+
+.hidden-box h2 {
+    color: #b14c79;
+    margin-bottom: 15px;
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 14px;
+    color: #a45c79;
+    line-height: 2;
+}
+
+.decoration {
+    position: fixed;
+    top: -40px;
+    z-index: 1;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 380px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 25px 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header-decoration">🎀</div>
+
+    <h1>Happy Birthday, Didi! ❤️</h1>
+
+    <p class="subtitle">
+        Today is all about you! 🌸
+        <br>
+        A little celebration for someone truly special.
+    </p>
+
+    <div class="divider">
+        ✨ 🌷 🦋 🌷 ✨
+    </div>
+
+    <!-- FAMILY PHOTO -->
+    <div class="photo-frame">
+
+        <img src="didi-photo.jpg"
+             alt="A beautiful family memory">
+
+        <div class="photo-caption">
+            💗 A beautiful memory to cherish forever 💗
+        </div>
+
+    </div>
+
+    <h1>Dear Didi 💕</h1>
+
+    <p class="message">
+        Some people make life more beautiful
+        simply by being part of it.
+
+        You are one of those special people.
+
+        May your life always be filled with
+        happiness, laughter, success and love.
+
+        Keep smiling and shining always! 🌸
+    </p>
+
+    <div class="divider">
+        🌷 💗 🌷
+    </div>
+
+    <!-- FIRST SURPRISE -->
+    <button onclick="showLetter()">
+        Open Your Special Letter 💌
+    </button>
+
+    <div class="hidden-box" id="letter">
+
+        <h2>My Dearest Didi ❤️</h2>
+
+        <p>
+            No matter how much we grow up,
+            you'll always be someone very special
+            in my life.
+
+            Thank you for being my sister.
+
+            I wish you endless happiness,
+            beautiful memories and success
+            in everything you do.
+
+            May every new day bring you
+            something wonderful.
+
+            You deserve all the happiness
+            in this world! 💗
+        </p>
+
+        <br>
+
+        <h2>Happy Birthday! 🎂</h2>
+
+        <p>With lots of love, your brother ❤️</p>
+
+        <button onclick="showSecond()">
+            One More Surprise! 🎁
+        </button>
+
+    </div>
+
+    <!-- SECOND SURPRISE -->
+    <div class="hidden-box" id="second">
+
+        <h2>One Last Thing... 🦋</h2>
+
+        <p>
+            Life is more beautiful with you in it.
+
+            Keep achieving your dreams,
+            keep smiling and never stop shining.
+
+            You will always have a special place
+            in my heart.
+
+            Happy Birthday once again, Didi! 🌸
+        </p>
+
+        <div style="font-size:35px; margin-top:15px;">
+            💗 🌷 🎂 🦋
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        Made with love, specially for Didi 🌷
+
+        <br>
+
+        A little website, a lot of love. ❤️
+
+        <br>
+
+        ✨ From your brother ✨
+
+    </div>
+
+</div>
+
+<script>
+
+function showLetter() {
+
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+function showSecond() {
+
+    const second = document.getElementById("second");
+
+    second.style.display = "block";
+
+    second.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+// Floating decorations
+
+function createDecoration() {
+
+    const items = [
+        "🌸", "💗", "🦋", "✨",
+        "🌷", "💕", "🎀"
+    ];
+
+    const decoration = document.createElement("div");
+
+    decoration.className = "decoration";
+
+    decoration.innerText =
+        items[Math.floor(Math.random() * items.length)];
+
+    decoration.style.left =
+        Math.random() * 100 + "vw";
+
+    decoration.style.fontSize =
+        (16 + Math.random() * 18) + "px";
+
+    decoration.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(decoration);
+
+    setTimeout(() => {
+        decoration.remove();
+    }, 10000);
+
+}
+
+setInterval(createDecoration, 650);
+
+</script>
+
+</body>
+</html>
